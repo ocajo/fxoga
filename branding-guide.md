@@ -115,7 +115,7 @@ body {
 - [x] Jerarquía tipográfica mejorada (H1: 4.5rem, H2: 3rem, H3: 1.75rem)
 - [x] Curva de animación premium (cubic-bezier 0.2, 0.8, 0.2, 1)
 - [x] Imagen del reformer avanzado integrada
-- [x] Imagen del pilates regenerativo integrada
+- [x] Imagen del pilates regenerativo integrada (corregido nombre de archivo)
 - [x] Motion Design Avanzado implementado (Parallax de scroll, Parallax de ratón, Animaciones mejoradas)
 - [x] Sección de bienvenida implementada con logo flex3.png
 - [x] Imagen "pose yoga" integrada como fondo de la sección de bienvenida
